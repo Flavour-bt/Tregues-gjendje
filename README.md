@@ -1,0 +1,1 @@
+Ne kete program perdoruesi mund te tregoje gjendjen e tij shpirterore dhe do ti kthehet ne formen e nje emoji. Program argetues dhe i kendshem per te ndihmuar sado pak perdoruesin per te rregulluar gjendjen e tyre momentale.
