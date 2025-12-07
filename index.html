@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mood Tracker ❤️</h1>
+        <p>Zgjidh gjendjen tënde shpirtërore për sot:</p>
+
+        <div class="mood-buttons">
+            <button class="mood" data-mood="😁">😁</button>
+            <button class="mood" data-mood="😊">😊</button>
+            <button class="mood" data-mood="😐">😐</button>
+            <button class="mood" data-mood="😔">😔</button>
+            <button class="mood" data-mood="😤">😤</button>
+            <button class="mood" data-mood="😰">😰</button>
+        </div>
+
+        <textarea id="note" placeholder="Shkruaj pak se si u ndjeve sot..."></textarea>
+
+        <button id="saveBtn" class="save-btn">Ruaj</button>
+
+        <h2>Historiku</h2>
+        <div id="history"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
